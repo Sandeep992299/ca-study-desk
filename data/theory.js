@@ -43,7 +43,10 @@ Dividend policy~Balance payout against reinvestment.~Signals and investor prefer
 Pricing and decisions~Optimum is where marginal revenue equals marginal cost.~Further units then add nothing.~Expected value ignores risk attitude.
 Balanced scorecard and benchmarking~Four linked perspectives; compare with best practice.~Profit alone is short term.~Choose few measures.
 Budgeting~Plan, coordinate and control.~Targets shape behaviour.~Flex before comparing.
-Data and digital~Describe, predict, prescribe from data.~Better information improves decisions.~Poor data misleads.`.split('\n').forEach(l=>{const [t,...r]=l.split('~');TH[t]=r});
+Data and digital~Describe, predict, prescribe from data.~Better information improves decisions.~Poor data misleads.
+Learning curve~Cumulative average time per unit drops by a constant % each time cumulative output doubles: Y = a·X^b.~Repetition reduces manual labour time, so budgets and quotes must reflect lower future hours.~Do not multiply cumulative average time by incremental units; subtract Total(old) from Total(new).
+Environmental management accounting~Link Physical EMA (kWh, m³, kg) with Monetary EMA (Rs.) and Material Flow Cost Accounting (MFCA).~Hiding utility and scrap costs in general overheads makes waste invisible.~Waste costs include lost raw material and conversion cost, not just disposal minus scrap proceeds.
+SLFRS for SMEs~Simplified standard: expense all borrowing costs (Sec 25), cost model for PPE (Sec 17-2015), >50% control presumption (Sec 9).~Reduces compliance burden for private entities without public accountability.~Unlike full LKAS 23, borrowing costs on qualifying assets are never capitalised under SLFRS for SMEs.`.split('\n').forEach(l=>{const [t,...r]=l.split('~');TH[t]=r});
 const MAP={'Consolidation':'Group accounts','Impairment and deferred tax':'LKAS 36 Impairment','Lease accounting':'SLFRS 16 Leases','Revenue with right of return':'SLFRS 15 Revenue','Transfer pricing':'Responsibility accounting','Investment appraisal':'Investment and valuation','Material variances':'Planning and variances'};
 // Why each wrong option is wrong, for the first 25 questions (same order as the options)
 `Wrong direction: carrying amount exceeds tax base|30% of the carrying amount ignores the tax base|Uses the tax base only
