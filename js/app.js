@@ -21,7 +21,7 @@ const ui=qs.map((q,i)=>mcq(q,'Question '+(i+1),(ok,x,list)=>{list.forEach(y=>y.c
 const done=btn('Submit section A',()=>{clearInterval(tick);done.remove();document.body.classList.remove('exam');let s=0;qs.forEach((q,i)=>{const a=ans[i];if(a&&a.ok)s++;mark(q,a&&a.x,ui[i].list,ui[i].b);save(q[1]+'|'+q[2],!!(a&&a.ok))});$('timer').textContent=`Section A: ${s} of 15`;btn('Start section B (essays)',()=>{$('view').innerHTML='';const es=shuf(W.filter(w=>w[0]==sub)).slice(0,3);es.forEach(essay);clock(Math.round(es.reduce((a,w)=>a+w[2]*1.8,0))*60,()=>$('timer').textContent='Time is up. Check the marking guides.')},null,'on')},null,'on');
 clock(1800,()=>done.click())}
 let bt=0,bn=1;
-function bank(){const list=T.filter(t=>t[0]==sub);bt%=list.length;const t=list[bt],[text,parts]=question(t,bn);
+function examBank(){const list=T.filter(t=>t[0]==sub);bt%=list.length;const t=list[bt],[text,parts]=question(t,bn);
 const row=el('div',null,'row');list.forEach((x,i)=>btn(x[1],()=>{bt=i;bn=1;render()},row,i==bt?'on':''));
 const nav=el('div',null,'row box');const to=v=>{bn=Math.min(PER,Math.max(1,Math.round(v)||1));render()};
 btn('Previous',()=>to(bn-1),nav);const no=el('input',null,null,nav);no.type='number';no.min=1;no.max=PER;no.value=bn;no.setAttribute('aria-label','Question number');no.onchange=()=>to(no.value);
@@ -38,7 +38,7 @@ if(page=='Practice'){const d=shuf(pick(Q));if(d.length)run(i=>d[i],d.length);els
 if(page=='Drill'){const g=gens();if(g.length)run(()=>make(shuf(g)[0]));else el('p','No calculation drill for this topic. Try flashcards or essays.')}
 if(page=='Cards'){const d=shuf(pick(F));if(!d.length){el('p','No cards for this topic yet. Choose another topic.');return}let i=0,back=false;const count=el('p'),c=btn('',()=>{back=!back;show()},null,'flip'),row=el('div',null,'row'),th=el('div');const show=()=>{count.textContent=`Card ${i+1} of ${d.length}. Tap to flip.`;c.textContent=d[i][back?3:2];c.classList.toggle('back',back);th.innerHTML='';theory(d[i][1],th)};const move=s=>{i=(i+s+d.length)%d.length;back=false;show()};btn('Previous',()=>move(-1),row);btn('Next',()=>move(1),row,'on');show()}
 if(page=='Essays'){const d=pick(W);d.forEach(essay);if(!d.length)el('p','No essay for this topic yet. Choose All topics.')}
-if(page=='Bank')bank();
+if(page=='Bank')examBank();
 if(page=='Mock'&&sub=='M'){const l=el('a','Open full 100-mark written mock paper','btn main',el('p'));l.href='mock-cl25-2-paper1.html'}
 if(page=='Mock'){el('div','Section A: 15 questions in 30 minutes. Section B: 3 scenario essays, self-marked. This is a practice format, not the official paper layout.','box');btn('Start mock exam',mock,null,'on')}
 if(page=='Papers'){el('p','KC and CL2/CL3 papers follow earlier curricula. Check answers against current standards.');let year;P.filter(p=>p[1]==sub).sort((a,b)=>b[0]-a[0]).forEach(p=>{if(p[0]!=year){year=p[0];el('h2',year);el('div',null,'row')}const a=el('a',p[2],'btn',$('view').lastChild);a.href=p[3];a.target='_blank';a.rel='noopener'});const a=el('a','All years on the CA Sri Lanka site','btn main',el('p'));a.href='https://www.casrilanka.com/casl/index.php?option=com_content&id=684';a.target='_blank'}
