@@ -1,6 +1,8 @@
 const B='https://www.casrilanka.com/casl/images/stories/',M='https://casrilanka-my.sharepoint.com/:b:/g/personal/educationpilotpapers_casrilanka_org/';
 // [year, subject, title, url]. Official CA Sri Lanka suggested solutions.
 const P=[
+[2026,'F','December 2026 CL-25-1 (Official)','https://www.casrilanka.com/casl/index.php?option=com_content&id=684'],
+[2026,'M','December 2026 CL-25-2 (Official)','https://www.casrilanka.com/casl/index.php?option=com_content&id=684'],
 [2026,'F','June 2026 CL-25-1',M+'IQCkMbWu6mNUSoUovEduxQnJASWvSeOGOlPPXxb9tPkIVlU?e=UsKgmt'],
 [2026,'M','June 2026 CL-25-2',M+'IQAdrQbOvAkAT6yyNmifHqK8AT8hURpyROSzNF7VaSZ8rdA?e=SUW6VL'],
 [2026,'F','January 2026 CL2',M+'IQBTg6RRduj7RIqqQc4WcVsEAYx4dbLMQ5sd-npkqXhFPLE?e=aEIBFX'],
