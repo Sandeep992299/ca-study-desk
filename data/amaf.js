@@ -31,16 +31,3 @@ bank('Pricing and decisions',`Profit 200 with probability 0.6, otherwise −50. 
 Option A pays 200 or −50 (probabilities 0.6, 0.4); B pays 80 in both. Value of perfect information?~52|152|100|20~Perfect 152 less best expected value 100.
 Using the same payoffs, a maximin decision maker chooses:~B|A|Either|Neither~B has the better worst outcome.
 Demand P = 500 − 2Q and marginal cost 100. Profit-maximising price?~300|100|250|400~MR = 500 − 4Q = 100, so Q = 100.`);
-W.push(['M','Risk management',20,`SCENARIO: A Sri Lankan importer must pay USD 500,000 in six months. Spot Rs/USD 300; six-month forward 309. USD deposits earn 4% a year; rupee borrowing costs 12% a year.
-REQUIRED: (a) compare a forward and a money market hedge, (b) advise, including other risks and alternatives.`,`(a) Forward: 154,500,000 (4). Money market: deposit 500,000/1.02 = 490,196; convert 147,058,824; cost with 6% interest 155,882,353 (8)
-(b) Forward is cheaper by about 1.38m (2). Consider the order being cancelled, bank counterparty risk, options for flexibility, leading or lagging and netting (6)`],
-['M','Business valuation and financing',20,`SCENARIO: A company with 10m shares at Rs 50 makes a 1 for 4 rights issue at Rs 40. An investor holds 1,000 shares.
-REQUIRED: (a) funds raised and ex-rights price, (b) investor wealth if rights are taken up, sold or ignored, (c) factors in choosing rights over debt.`,`(a) 2.5m shares × 40 = 100m; TERP 48 (5)
-(b) Take up: 60,000 − 10,000 = 50,000. Sell: 48,000 + 250 × 8 = 50,000. Ignore: 48,000 (9)
-(c) Gearing, cost of capital, control, issue costs, tax relief on interest, covenants, market conditions (6)`],
-['M','Cost of capital',20,`SCENARIO: Market values are equity 600m (cost 16%) and debt 400m (pre-tax 10%), tax 30%. A 500m project returns 70m after tax every year for ever.
-REQUIRED: (a) WACC and NPV, (b) when this WACC is unsuitable and what to do.`,`(a) WACC 0.6 × 16 + 0.4 × 7 = 12.4% (6). NPV 70/0.124 − 500 = 64.5m (6)
-(b) Different business risk or a material change in gearing. Take a proxy equity beta, ungear, regear and use CAPM, or use adjusted present value (8)`],
-['M','Planning and variances',20,`SCENARIO: Original standard: 2 kg per unit at Rs 100. With hindsight it should have been 2.1 kg at Rs 110. 1,000 units used 2,050 kg bought at Rs 112.
-REQUIRED: (a) planning and operational variances, (b) assess the purchasing and production managers.`,`(a) Planning: 231,000 − 200,000 = 31,000 adverse (5). Operational price 4,100 adverse; usage 5,500 favourable (8)
-(b) Judge managers on operational variances only. Purchasing paid slightly above the revised price; production saved material. Check quality links and keep revisions objective (7)`]);

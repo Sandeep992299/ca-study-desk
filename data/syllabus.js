@@ -75,25 +75,5 @@ Prescriptive analytics?~Recommends actions.
 ERP?~Integrated system across business functions.
 Power BI use?~Interactive variance dashboards.
 Data governance?~Ownership, quality, security and lawful use of data.`);
-W.push(['F','Sustainability reporting',20,`SCENARIO: A listed tea producer faces more frequent floods and a proposed carbon levy. The board wants to report only its tree-planting programme.
-REQUIRED: (a) advise on disclosures under SLFRS S2, (b) comment on the board's proposal.`,`(a) Governance oversight (3); physical and transition risks and their effects on strategy and financial position, with scenario-based resilience (6); risk management process (3); Scope 1, 2 and 3 emissions and targets (4)
-(b) Reporting only good news is not a fair presentation; material risks must be included; greenwashing harms trust (4)`],
-['F','Analysis and interpretation',20,`SCENARIO: A company's revenue rose from 1,000 to 1,400, gross margin fell from 40% to 32%, receivable days rose from 45 to 80 and operating cash flow turned negative.
-REQUIRED: Interpret the performance and recommend actions.`,`Revenue up 40% but gross profit only 400 to 448, up 12% (5)
-Possible price cuts, cost increases or mix change (4)
-Receivables tie up cash: looser credit, disputes or early revenue recognition (5)
-Signs of overtrading; review credit control, pricing, funding and revenue cut-off (6)`],
-['M','Balanced scorecard and benchmarking',20,`SCENARIO: A private hospital measures only monthly profit. Patient complaints and nurse turnover are rising.
-REQUIRED: Design a balanced scorecard with one objective and measure per perspective, explain the links, and state two implementation risks.`,`Learning: retain nurses, turnover rate (3)
-Process: cut waiting, average waiting time (3)
-Customer: patient trust, complaints or satisfaction score (3)
-Financial: sustainable margin, operating margin (3)
-Links: stable staff improve process, then patient experience, then income (4)
-Risks: too many measures, poor data, gaming, weak leadership support (4)`],
-['M','Budgeting',20,`SCENARIO: Head office imposes last year's budget plus 5%. Managers spend any surplus in March and pad requests.
-REQUIRED: Evaluate the problem and recommend an alternative budgeting approach.`,`Incremental budgets carry forward waste; imposed targets weaken motivation (5)
-Year-end spending and slack are behavioural and ethical problems (5)
-Options: zero-based, activity-based, rolling, participative or Beyond Budgeting, with costs and benefits (6)
-Recommend a justified mix, for example zero-based review of support costs with rolling forecasts (4)`]);
 const EXTRA=['Risk management','Business valuation and financing','Dividend policy','Pricing and decisions','CVP analysis'];
 for(const a of [Q,F,W])for(const x of a)if(x[0]=='M'&&EXTRA.includes(x[1]))x[1]='Extra: '+x[1];

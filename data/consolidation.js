@@ -48,15 +48,3 @@ Losing control: retained interest?~Remeasured at fair value.
 Change in ownership keeping control?~An equity transaction; goodwill is unchanged.
 Measurement period?~Up to one year from acquisition.
 Pre-acquisition reserves?~Included in net assets for goodwill, not in group retained earnings.`.split('\n').forEach(l=>F.push(['F','Group accounts',...l.split('~')]));
-W.push(['F','Group accounts',30,`SCENARIO: P acquired 75% of S on 1 July 2025; year end 31 March 2026. Consideration: cash 1,200m; 242m payable on 1 July 2027 (discount rate 10%); contingent consideration with fair value 100m, remeasured to 130m at year end due to post-acquisition performance. On 1 April 2025 S had capital 500m and retained earnings 460m; it earned 240m evenly over the year. At acquisition land was worth 80m and plant 60m above carrying amount (plant life 5 years). After acquisition S sold P goods for 100m at a 20% margin; 40% remain. NCI is measured at its proportionate share. P's retained earnings before any adjustments below are 2,000m. Ignore deferred tax.
-REQUIRED: (a) goodwill, (b) NCI at year end, (c) group retained earnings, (d) explain the contingent consideration treatment.`,`(a) Consideration 1,200 + 200 + 100 = 1,500. Net assets 500 + 520 + 140 = 1,160. NCI 290. Goodwill 630 (10)
-(b) S profit 180 − depreciation 9 − unrealised profit 8 = 163. NCI 290 + 40.75 = 330.75 (8)
-(c) 2,000 + 122.25 − unwinding 15 − remeasurement 30 = 2,077.25 (8)
-(d) A liability remeasured for post-acquisition events goes to profit or loss; goodwill is unchanged (4)`],
-['F','Group accounts',20,`SCENARIO: P owns 80% of S (NCI at proportionate share). At year end S's net assets are 900m, goodwill is 160m and the recoverable amount of S is 1,000m. The next day P buys a further 10% for 130m.
-REQUIRED: (a) the impairment, (b) the effect of the further purchase, with reasons.`,`(a) Notional goodwill 200; total 1,100; loss 100 (6). Recognise 80%, 80m, all to the parent; goodwill 80 (5)
-(b) NCI 180 falls by 90 (4). 130 − 90 = 40 debit to parent equity; control is unchanged so no new goodwill or profit or loss (5)`],
-['F','Group accounts',25,`SCENARIO: P owns 70% of S and sells 50% for 800m, keeping 20% with significant influence (fair value 300m). At disposal S's net assets are 1,000m, goodwill 200m and NCI 360m. No OCI balances. In the next year S earns 100m and pays total dividends of 30m.
-REQUIRED: (a) group gain, (b) the investment at the next year end, (c) explain the change in accounting.`,`(a) 800 + 300 + 360 − (1,000 + 200) = 260 (10)
-(b) 300 + 20% × 100 − 20% × 30 = 314 (7)
-(c) Consolidate results to the disposal date; then derecognise assets, liabilities, goodwill and NCI. Remeasure the retained interest at fair value as the deemed cost of an associate and apply the equity method (8)`]);
