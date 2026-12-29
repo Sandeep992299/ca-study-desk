@@ -43,8 +43,4 @@ const F=[
 ["M","Investment and valuation","When can NPV and IRR disagree?","Mutually exclusive projects differing in scale or timing. Prefer NPV."],
 ["M","Working capital","Signs of overtrading?","Rapid sales growth, falling liquidity, rising payables and overdraft."]];
 // Written: [subject, topic, marks, question, model answer and marking points]
-const W=[
-["F","LKAS 36 Impairment",10,"A CGU has goodwill 100, plant 400 and buildings 500. Recoverable amount is 810. No individual asset values are known. Show the allocation and explain the reversal rules.","Carrying 1,000 − 810 = loss 190 (2)\nGoodwill written off: 100 (2)\nRemaining 90 split 400:500. Plant 40, buildings 50 (3)\nPlant 360, buildings 450 (1)\nGoodwill impairment is never reversed. Other assets may be reversed if estimates change, capped at the depreciated amount had there been no impairment (2)"],
-["F","SLFRS 16 Leases",8,"Lease: 3 payments of 100 in arrears, implicit rate 10%. Show initial measurement and year 1 charges, assuming no other costs and straight-line depreciation over 3 years.","Liability and right-of-use asset 248.69 (3)\nInterest 24.87 (2)\nDepreciation 82.90 (2)\nClosing liability 173.56 (1)"],
-["M","Responsibility accounting",10,"Division A: profit 300, capital 1,500. A project needs 500 and earns 90 a year. Cost of capital 15%. Advise using ROI and RI.","ROI now 20%; project 18%; combined 390/2,000 = 19.5% (4)\nRI now 75; project 15; combined 90 (3)\nAccept: return beats 15%. An ROI-judged manager may reject it, a goal congruence problem (3)"],
-["M","Investment and valuation",10,"Explain why NPV is preferred to IRR, and give two limits of NPV in practice.","NPV measures absolute wealth added (2)\nAssumes reinvestment at cost of capital (2)\nIRR may give multiple rates or wrong ranking (2)\nLimits: depends on uncertain forecasts and discount rate (2); ignores managerial flexibility unless real options are valued (2)"]];
+const W=[];
